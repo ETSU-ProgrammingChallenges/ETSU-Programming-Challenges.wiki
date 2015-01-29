@@ -6,7 +6,7 @@ Each submission will be judged on three criteria: Speed, Memory Footprint, and S
 
 ## Turning in your submission
 
-Each challenge will have it's own Github page. You will submit your work by forking(Insert Barrett joke here) the repository and then submitting a pull request containing your code. If you have problems with this please read the Github documentation on [Pull Requests](https://help.github.com/articles/using-pull-requests/).
+Each challenge will have it's own Github page. You will submit your work by forking (Insert Barrett joke here) the repository and then submitting a pull request containing your code. If you have problems with this please read the Github documentation on [Pull Requests](https://help.github.com/articles/using-pull-requests/).
 
 ## How your submission will be tested
 
