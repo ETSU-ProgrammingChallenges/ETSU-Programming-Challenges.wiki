@@ -10,4 +10,4 @@ Each challenge will have it's own Github page. You will submit your work by fork
 
 ## How your submission will be tested
 
-If your submission doesn't run the judges will make no attempt to get it running and you will receive a 0 on all scoring criteria. If there is a mistake in the output you will receive a 0 on all scoring criteria.   There will usually be other criteria for each challenge and they will be listed on each challenge's repository. 
+If your submission doesn't run the judges will make no attempt to get it running and you will receive a **0** on all scoring criteria. If there is a mistake in the output you will receive a **0** on all scoring criteria.   There will usually be other criteria for each challenge and they will be listed on each challenge's repository. 
